@@ -42,13 +42,13 @@ Different benchmarks are available on this [blog](https://questdb.com/blog/?tag=
 -Bigger ingestion capacity than arrow DF (>15x in our case)  
 -Requires more coding, timestamps must be handled with care  
 
-## IV Open source vs Enterprise edition
+## III Open source vs Enterprise edition
 For the [full comparison](https://questdb.com/enterprise).  
 -Security: RBAC, user management, automatic incremental snapshot  
 -Performance: Multi-host failover, replicas  
 -Storage: Hot/cold tier (blob, parquet storage...), adavanced TTL policies
 
-## V Conclusion
+## IV Conclusion
 +Good doc  
 +Clients available in different languages (Py, C#, Java...)  
 +Pandas/polars friendly  
