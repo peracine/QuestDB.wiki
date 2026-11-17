@@ -1,7 +1,7 @@
 # QUESTDB
 
 ## I Presentation 
-**[QuestDB](questdb.com)** is an open-source (Apache License 2.0) column-oriented time series database created in 2018, written in Java and C++.
+**[QuestDB](https://questdb.com)** is an open-source (Apache License 2.0) column-oriented time series database created in 2018, written in Java and C++.
 
 ### 4 protocols  
 -**QWP** (QuestDB Wire Protocol): bi-directional protocol over WebSocket _(QuestDB >= 10.0.0)_  
