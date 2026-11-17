@@ -22,7 +22,7 @@ QuestDB stores data in a [three-tier architecture](https://questdb.com/docs/arch
 In addition to support ANSI SQL, QuestDB implements extensions for [time series](https://questdb.com/docs/concepts/deep-dive/sql-extensions), [resampling](https://questdb.com/docs/query/sql/sample-by) and [aggregation](https://questdb.com/docs/query/functions/aggregation).  
 Different benchmarks are available on this [blog](https://questdb.com/blog/?tag=comparison).
 
-## II Demo presenting QuestDB with the new QWP protocol 
+## II Demo
 - Browser-based SQL client: [Web console](http://localhost:9000/index.html) 
 - Python: [notebook](https://github.com/peracine/QuestDB/blob/main/QuestDB_demo.ipynb)  
 - C#: [Demo tests](https://github.com/peracine/QuestDB/tree/main/BackEnd/QuestDB)  
